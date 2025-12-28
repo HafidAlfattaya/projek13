@@ -1,0 +1,55 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+}
+
+h2 {
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+/* Link Tambah Data */
+a[href="tambahDataMhs.php"] {
+    color: #551A8B;
+    text-decoration: underline;
+    font-size: 16px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border: 2px solid black; 
+}
+
+th, td {
+    border: 2px solid black; 
+    padding: 6px;
+    text-align: left;
+    vertical-align: middle;
+    font-size: 13px;
+}
+
+th {
+    text-align: center;
+    font-weight: bold;
+    background-color: #f2f2f2;
+}
+
+td:nth-last-child(1),
+td:nth-last-child(2) {
+    text-align: center;
+    width: 60px; 
+}
+
+/* Warna link Edit & Hapus */
+td a {
+    text-decoration: none;
+    font-weight: bold;
+}
+td a[href*="koreksi"] { color: blue; } 
+td a[href*="hapus"] { color: red; }
+
